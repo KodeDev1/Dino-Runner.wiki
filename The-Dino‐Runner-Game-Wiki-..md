@@ -4,7 +4,7 @@ Made by - KodeDev1 at 14/12/2026
 In here there is endless fun !
 the game is inspired by google dino game.
 We made its colorfull and fun version
-COME LETS PLAY IT AND SEE HOW MUCH SCORE YOU GET
+COME LETS PLAY IT AND SEE HOW MUCH SCORE YOU GET GAME
 AT -  https://kodedev1.github.io/Dino-Runner/
 
 MORE ABOUT IT - Dino-Runner is an exciting, fast-paced endless running game inspired by the classic dinosaur runner experience. The game challenges players to control a dinosaur as it runs through a never-ending landscape filled with obstacles, testing their reflexes, timing, concentration, and reaction speed. The main objective is simple: survive for as long as possible, avoid obstacles, and achieve the highest score.
